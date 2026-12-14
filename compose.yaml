@@ -18,7 +18,7 @@ networks:
 services:
   unbound:
     container_name: unbound
-    image: madnuttah/unbound:1.26.2-0
+    image: madnuttah/unbound:1.26.3-0
     volumes:
       - ./unbound.conf:/usr/local/unbound/unbound.conf:rw
       - ./unbound-cachedb.enc.conf:/usr/local/unbound/cachedb.conf:ro # decrypted by doco-cd
